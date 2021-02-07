@@ -1,1 +1,1 @@
-Welcome to the pywemo wiki!
+Welcome to the pyWeMo wiki! See the `Pages` on the right to explore the wiki.
