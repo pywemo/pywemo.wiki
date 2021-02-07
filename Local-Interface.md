@@ -45,6 +45,7 @@ As mentioned above, the `LOCATION` header from discovery provides the URL for th
 pyWeMo will automatically parse this information and enumerate all the services provided by the device. The services and their methods and parameters can be printed by calling the `explain()` method.
 
 ```python
+import pywemo
 device = pywemo.discovery.device_from_description(
     pywemo.discovery.setup_url_for_address(WEMO_IP, 0), None
 )
