@@ -23,7 +23,7 @@ HTTP/1.1 200 OK
 CACHE-CONTROL: max-age=86400
 DATE: Mon, 08 Feb 2021 01:53:36 GMT   
 EXT:
-LOCATION: http://192.168.100.1:49152/setup.xml
+LOCATION: http://192.168.1.100:49152/setup.xml
 OPT: "http://schemas.upnp.org/upnp/1/0"; ns=01
 SERVER: Unspecified, UPnP/1.0, Unspecified
 X-User-Agent: redsonic
