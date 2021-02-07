@@ -24,7 +24,7 @@ device.basicevent.setAutoFWUpdate(enableAutoUpdate=0)
 
 ### Firewall to block internet access
 
-WeMo devices can be put on an isolated VLAN and/or blocked from accessing the cloud service with a firewall. However, due to period connectivity checks that the device performs, completely blocking the internet will result in some devices flashing a red colored LED periodically. It is recommended to allow the devices access to ICMP for both `heartbeat.xwemo.com` and `8.8.8.8`. This should avoid the red flashing LED.
+WeMo devices can be put on an isolated VLAN and/or blocked from accessing the cloud service with a firewall. However, due to periodic connectivity checks that the device performs, completely blocking the internet will result in some devices flashing a red colored LED periodically. It is recommended to allow the devices access to ICMP for both `heartbeat.xwemo.com` and `8.8.8.8`. This should avoid the red flashing LED.
 
 ### DHCP settings
 
