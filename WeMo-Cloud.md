@@ -19,7 +19,10 @@ import pywemo
 device = pywemo.discovery.device_from_description(
     pywemo.discovery.setup_url_for_address(WEMO_IP, 0), None
 )
-device.basicevent.setAutoFWUpdate(enableAutoUpdate=0)
+if hasattr(device.basicevent, 'setAutoFWUpdate'):
+    device.basicevent.setAutoFWUpdate(enableAutoUpdate=0)
+else:
+    print('setAutoFWUpdate is not supported on this device')
 ```
 
 ### Firewall to block internet access
