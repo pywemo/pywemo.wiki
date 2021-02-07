@@ -8,7 +8,7 @@ WeMo operates a cloud service to allow users to control their devices remotely, 
 
 ## Disconnecting from the cloud
 
-There is a concern that Belkin could, in the future, update the Wemo device firmware and disable or break the [Local API](Local-Interface). If this happens, pywemo may no longer function on that device.
+There is a concern that Belkin could, in the future, update the Wemo device firmware and disable or break the [Local API](Local-Interface). If this happens, pywemo may no longer function on that device. This section describes a few methods to _hopefully_ avoid such a situation.
 
 ### Disable automatic firmware updates
 
