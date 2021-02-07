@@ -173,3 +173,5 @@ manufacture
 -----------
   GetManufactureData(ManufactureData)   
 ```
+
+Within the [WeMo firmware](WeMo-Firmware) the local API is contained within the `libUPnPHndlr.so` library.
