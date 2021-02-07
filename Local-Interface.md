@@ -17,7 +17,7 @@ USN: uuid:Socket-1_0-SerialNumberRemoved::urn:Belkin:service:basicevent:1
 
 ```
 
-WeMo devices will also all responsd to a SSDP M-SEARCH message. The response is very similar to the NOTIFY message.
+WeMo devices will also all respond to a SSDP M-SEARCH message. The response is very similar to the NOTIFY message.
 ```http
 HTTP/1.1 200 OK
 CACHE-CONTROL: max-age=86400
