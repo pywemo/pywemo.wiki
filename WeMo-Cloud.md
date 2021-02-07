@@ -4,7 +4,7 @@ WeMo operates a cloud service to allow users to control their devices remotely, 
 
 * `heartbeat.xwemo.com`: WeMo devices perform an ICMP connectivity check periodically to ensure they remain connected to the internet. 
 * `api.xbcs.net`: This is the main cloud service for WeMo devices. Devices report their state and receive commands from this host.
-* `nat.wemo2.com`: Uncertain; possibly related to to a [Traversal Using Relays around NAT](https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT) (TURN) service.
+* `nat.wemo2.com`: Uncertain; possibly related to a [Traversal Using Relays around NAT](https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT) (TURN) service.
 
 ## Disconnecting from the cloud
 
