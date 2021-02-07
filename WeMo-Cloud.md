@@ -15,6 +15,7 @@ There is a concern that Belkin could, in the future, update the Wemo device firm
 The local API on some devices contains a `setAutoFWUpdate` method. See the [Local Interface](Local-Interface) for how to determine if your device supports this method. The default value for the `AutoFWUpdate` feature is unknown. The Auto firmware update feature can be disabled by calling this method.
 
 ```python
+import pywemo
 device = pywemo.discovery.device_from_description(
     pywemo.discovery.setup_url_for_address(WEMO_IP, 0), None
 )
