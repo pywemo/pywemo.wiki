@@ -2,7 +2,7 @@ WeMo devices are both directly controllable with a local API and also connect to
 
 ## Discovery
 
-All WeMo devices send and respond to UPnP discovery messages. This allows the WeMo device to be found on the local network without needing to know the IP address of the device. Following the UPnP specification, WeMo devices use the Simple Service Discovery Protocol (SSDP) for their discovery mechanism. 
+All WeMo devices send and respond to UPnP discovery messages. This allows the WeMo device to be found on the local network without needing to know the IP address of the device. Following the UPnP specification, WeMo devices use the Simple Service Discovery Protocol (SSDP) for their discovery mechanism.
 
 WeMo devices periodically publish their locations by sending a SSDP NOTIFY message.
 ```http
@@ -21,7 +21,7 @@ WeMo devices will also all respond to a SSDP M-SEARCH message. The response is v
 ```http
 HTTP/1.1 200 OK
 CACHE-CONTROL: max-age=86400
-DATE: Mon, 08 Feb 2021 01:53:36 GMT   
+DATE: Mon, 08 Feb 2021 01:53:36 GMT
 EXT:
 LOCATION: http://192.168.1.100:49152/setup.xml
 OPT: "http://schemas.upnp.org/upnp/1/0"; ns=01
@@ -36,7 +36,7 @@ In both messages, the `LOCATION` header contains the URL for the UPnP descriptio
 
 ### Default ports
 
-WeMo devices do not have one standard TCP port for the local UPnP API. However WeMo devices typically use a small range of ports. This simplifies discovery when the IP address of the device is static. The ports typically used by WeMo are kept in the [PROBE_PORTS](https://github.com/pavoni/pywemo/blob/1253cdd32a4c0d63aa628c52cc0420308a1ce322/pywemo/ouimeaux_device/__init__.py#L18) variable.
+WeMo devices do not have one standard TCP port for the local UPnP API. However WeMo devices typically use a small range of ports. This simplifies discovery when the IP address of the device is static. The ports typically used by WeMo are kept in the [PROBE_PORTS](https://github.com/pywemo/pywemo/blob/1253cdd32a4c0d63aa628c52cc0420308a1ce322/pywemo/ouimeaux_device/__init__.py#L18) variable.
 
 ## WeMo Local APIs
 
@@ -121,8 +121,8 @@ basicevent
   setHKSetupState(HKSetupDone)
   getHKSetupState(HKSetupDone)
   setAutoFWUpdate(enableAutoUpdate)
-  SetEnforceSecurity(SecurityEnabled)   
-  GetEnforceSecurity(SecurityEnabled)   
+  SetEnforceSecurity(SecurityEnabled)
+  GetEnforceSecurity(SecurityEnabled)
   removeHomekitData()
 
 firmwareupdate
@@ -137,7 +137,7 @@ rules
   GetRulesDBPath(RulesDBPath)
   SetRulesDBVersion(RulesDBVersion)
   GetRulesDBVersion(RulesDBVersion)
-  SetRuleID(RuleID, RuleMsg, RuleFreq)  
+  SetRuleID(RuleID, RuleMsg, RuleFreq)
   DeleteRuleID(RuleID)
   SimulatedRuleData(DeviceList, DeviceCount)
   FetchRules(ruleDbPath, ruleDbVersion, errorInfo)
@@ -172,7 +172,7 @@ smartsetup
 
 manufacture
 -----------
-  GetManufactureData(ManufactureData)   
+  GetManufactureData(ManufactureData)
 ```
 
 Within the [WeMo firmware](WeMo-Firmware) the local API is contained within the `libUPnPHndlr.so` library.
