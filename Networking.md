@@ -2,7 +2,7 @@ pyWeMo is designed for local control of WeMo devices. For all features of pyWeMo
 
 ## Features that require pyWeMo to be on the same LAN
 
-1. **Discovery:** pyWeMo can automatically discover devices on your network. It does this by sending a UPnP/SSDP request to the broadcast address on the subnet. WeMo devices on the same subnet will respond to this request and be used automatically by pyWeMo.
+1. **Discovery:** pyWeMo can automatically discover devices on your network. It does this by sending a UPnP/SSDP request to the broadcast address on the subnet. WeMo devices on the same subnet will respond to this request and be used automatically by pyWeMo. See [Discovery](Local-Interface#discovery) for more details.
 
 1. **Subscriptions:** WeMo devices can deliver push notifications when their state changes. pyWeMo uses these subscriptions to update the device state as soon as it changes. The push notifications differ based on the device. Switch/dimmer devices send push notifications when button on the device is pressed. Motion sensors send push notifications when motion is detected. The humidifier, link, insight, and maker devices similarly send push notifications when their state is changed. 
 
