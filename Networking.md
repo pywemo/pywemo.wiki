@@ -18,7 +18,7 @@ Here are some tips for running clients that use pyWeMo.
 
 As long as the Docker host has an interface on the same LAN as the WeMo device, any Docker containers running on the host can also have an interface on the same LAN. The simplest way to do this is by configuring the Docker container with host networking: `--network host`.
 
-Alternatively, Docker can use any bridge interface on the host for the container's network. Here is an example configuration for an Ubuntu host. In this example, the `enp4s0` interface is connected to a switch that supports VLANs. VLAN `100` is used for an `IoT` LAN. An interface is added for the VLAN (`enp4s0.100`) and that interface is then added to a bridge (`br100`). Docker is also configured so it can use the same bridge interface.
+Alternatively, Docker can use any bridge interface on the host for the container's network. Here is an example configuration for an Ubuntu host. In this example, the `enp4s0` interface is connected to a switch that supports VLANs. VLAN `100` is used for an `IoT` LAN. A host interface is added for the VLAN (`enp4s0.100`) and that interface is then added to a bridge (`br100`). Docker is also configured so it can add containers to the same bridge interface.
 
 */etc/network/interfaces* (Ubuntu host)
 ```
