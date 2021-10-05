@@ -34,7 +34,7 @@ iface br100 inet static
     bridge_ports enp4s0.100
 ```
 
-The `hass` container is added to the IoT network, and two other networks that are setup in the same way. Static IPs are assigned to the container just outside of the range of the dynamic IPs assigned by Docker.
+The `hass` container is added to the IoT network, and two other networks that are setup in the same way. Static IPs are assigned to the container just outside of the range of the dynamic IPs assigned by Docker. These IP addresses should also be chosen to avoid the range of IPs allocated by any DHCP server on the subnet also.
 
 *docker-compose.yaml*
 ```yaml
