@@ -62,3 +62,15 @@ networks:
 ```
 
 The key is to match the ipam & driver_opts up with the same interface & settings as the bridge interface on the host.
+
+## Tips for running on a different LAN
+
+If your WeMo devices are all on a single separate LAN, you can make subscriptions work using the following steps:
+1. Set the environment variable PYWEMO_CALLBACK_ADDRESS to the IP address of the WeMo device gateway, plus the port (e.g. "192.168.2.1:8989")
+1. Create a destination NAT rule on your gateway router, so that connections to the gateway are forwarded to pyWeMo. For example, on a Unifi Dream Machine or other iptables-based router:
+
+  `iptables -t nat -A PREROUTING -s 192.168.2.0/24 -d 192.168.2.1/32 -p tcp --dport 8989 -j DNAT --to-destination 192.168.1.2`
+
+  (where 192.168.2.0/24 is the WeMo device network, 192.168.2.1 is the WeMo network gateway configured in step 1, 8989 is the port configured in step 1, and 192.168.1.2 is the host running pyWeMo)
+
+  Note that for Unifi devices such as the UDM and UDM Pro, this iptables command will be lost on a restart unless you use something [like this](https://github.com/boostchicken-dev/udm-utilities/blob/master/on-boot-script/README.md).
