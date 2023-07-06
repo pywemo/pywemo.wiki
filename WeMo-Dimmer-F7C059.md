@@ -1,3 +1,4 @@
+The photo shows the locations for connection to VCC (3.3V), GND, UART_TXD0 and UART_RXD0
 ![Logic board](https://github.com/pywemo/pywemo/assets/289218/cda17359-9f4b-45ac-8d46-f0da717daa60)
 
 Metal pads at the top
