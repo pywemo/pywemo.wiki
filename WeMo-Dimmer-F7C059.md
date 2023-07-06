@@ -5,7 +5,7 @@ Metal pads at the top
 
 1. Unknown (TP74) - Nearest to female header pins
 2. Unknown (TP72)
-3. GND (TP11) - Black clip in the photo
+3. GND (TP11) - Black clip (barely) in the photo at the top
 4. VCC 3.3V 0.2A (TP10) - Nearest to antenna socket - Red alligator clip in the photo
 
 Serial - 57600 baud (The picture shows probes on the two pads)
