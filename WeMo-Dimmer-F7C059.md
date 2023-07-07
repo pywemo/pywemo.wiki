@@ -115,3 +115,24 @@ syslog: wemoApp:[2023-07-06][18:06:56.462170]<logger.c:onOffPvtUploadLogs:553> [
 
 syslog: wemoApp:[2023-07-06][18:06:56.462313]<DebugFrameWork.c:processLogUploadCmd:221> [1014:"checkInetConnect"] Start uploading log files from remote
 ```
+
+Remove the file to disable the extra logging.
+
+```
+root@wemo_dimmer:~# rm /tmp/Belkin_settings/enableLog
+root@wemo_dimmer:~# syslog: wemoApp:[2023-07-06][18:18:27.634989]<wifiHndlr.c:checkInetConnectivity:3274> [1014:"checkInetConnect"] Disabling logging.
+
+syslog: nvram/1014/NvramStartDaemon: Called
+
+nvram/1014/NvramStartDaemon: Called
+syslog: nvram/1014/NvramStartDaemon: Sending SIGHUP to nvramd (1708)
+
+nvram/1014/NvramStartDaemon: Sending SIGHUP to nvramd (1708)
+nvram/1014/NvramStartDaemon: Called
+nvram/917/NvramStartDaemon: Called
+nvram/917/NvramStartDaemon: Sending SIGHUP to nvramd (1708)
+nvram/1708/NvramCommitInternal: Flushing cache to flash
+nvram/1708/FlashWrite: ioctl(MEMUNLOCK) failed - Operation not supported
+nvram/1708/NvramCommitInternal: Flash write complete
+nvram/1708/BuildIndex: 38 variables defined in NVRAM
+```
