@@ -16,7 +16,7 @@ Serial - 57600 baud (The picture shows probes on the two pads)
 
 ## Access the device through the root account
 
-Early in the boot process there is a prompt to enter safe mode
+Early in the boot process there is a prompt to enter failsafe mode
 
 ```
 Press the [f] key and hit [enter] to enter failsafe mode
