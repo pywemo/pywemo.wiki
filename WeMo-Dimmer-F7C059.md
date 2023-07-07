@@ -12,7 +12,7 @@ Metal pads at the top
 Serial - 57600 baud (The picture shows probes on the two pads)
 
 * UART_TXD0: Above the T in TP19 label
-* UART_RXD0: Beside, above R20 label
+* UART_RXD0: To the left of UART_TXD0, above R20 label
 
 ## Access the device through the root account
 
