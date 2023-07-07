@@ -75,3 +75,43 @@ New password:
 passwd: password for root is unchanged
 root@(none):/# reboot
 ```
+
+## Enabling more logging
+
+More debugging output can be added to the serial console by `touch`ing the `/tmp/Belkin_settings/enableLog` file.
+
+```
+wemo_dimmer login: root
+
+
+BusyBox v1.23.2 (2020-12-08 14:12:54 PST) built-in shell (ash)
+
+  _______                     ________        __
+ |       |.-----.-----.-----.|  |  |  |.----.|  |_
+ |   -   ||  _  |  -__|     ||  |  |  ||   _||   _|
+ |_______||   __|_____|__|__||________||__|  |____|
+          |__| W I R E L E S S   F R E E D O M
+ -----------------------------------------------------
+ CHAOS CALMER (Chaos Calmer, r10546)
+ -----------------------------------------------------
+  * 1 1/2 oz Gin            Shake with a glassful
+  * 1/4 oz Triple Sec       of broken ice and pour
+  * 3/4 oz Lime Juice       unstrained into a goblet.
+  * 1 1/2 oz Orange Juice
+  * 1 tsp. Grenadine Syrup
+ -----------------------------------------------------
+root@wemo_dimmer:~# touch /tmp/Belkin_settings/enableLog
+root@wemo_dimmer:~# SetBelkinParameter - ParameterName = PVT_LOG_ENABLE , ParameterValue = 1
+nvram/1014/NvramStartDaemon: Called
+nvram/1014/NvramStartDaemon: Starting daemon
+NVRAM daemon starting
+syslog: wemoApp:[2023-07-06][18:06:56.461571]<logger.c:setLogLevel:494> [1014:"checkInetConnect"] setting gloggerLevel to: 7 from flash... success
+
+syslog: WDLOG: 2023-07-06T18:06:56-0800|wemoApp:|setLogLevel|setting gloggerLevel to: 7 from flash... success
+
+syslog: wemoApp:[2023-07-06][18:06:56.462015]<logger.c:initLogger:528> [1014:"checkInetConnect"] UPnP Log Disabled:0
+
+syslog: wemoApp:[2023-07-06][18:06:56.462170]<logger.c:onOffPvtUploadLogs:553> [1014:"checkInetConnect"] UPnP Log Disabled:0
+
+syslog: wemoApp:[2023-07-06][18:06:56.462313]<DebugFrameWork.c:processLogUploadCmd:221> [1014:"checkInetConnect"] Start uploading log files from remote
+```
