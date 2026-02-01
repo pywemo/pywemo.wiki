@@ -1,6 +1,6 @@
 This is a list of known products and the pywemo status of each. This list was started in November of 2025 in response to Belkin ending WeMo support. Any entry with N/A is unreported since this table was added. If you have any of these devices and use them with PyWeMo, please let us know in [this issue](https://github.com/pywemo/pywemo/issues/773) so that we can complete this list.
 
-This list is mostly from (this Belkin article)[https://www.belkin.com/support-article/?articleNum=335419], but it may not be a complete list of all products. SKU's with an asterisk at the end, like F7C029V2*, are not listed in the article.
+This list is mostly from [this Belkin article](https://www.belkin.com/support-article/?articleNum=335419), but it may not be a complete list of all products. SKU's with an asterisk at the end, like F7C029V2*, are not listed in the article.
 
 Note: the SKU unfortunately needs to be looked up on the physical device itself, the device has no API to provide this information.
 
