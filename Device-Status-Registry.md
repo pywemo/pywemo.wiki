@@ -23,7 +23,8 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 | F7C027    | Wemo Switch                             | Switch               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
 | F7C062    | Wemo Light Switch v2                    | N/A                  | N/A                 | N/A
 | F7C029    | Wemo Insight                            | Insight              | Works               | WeMo_WW_2.00.11483.PVT-OWRT-Insight
-| F7C029V2* | Wemo Insight V2                         | Insight              | Works               | WeMo_WW_2.00.10062.PVT-OWRT-InsightV2, WeMo_WW_2.00.11851.PVT-OWRT-InsightV2
+| F7C029V2* | Wemo Insight V2                         | Insight              | Works               | WeMo_WW_2.00.10062.PVT-OWRT-InsightV2
+WeMo_WW_2.00.11851.PVT-OWRT-InsightV2
 | WLS0403   | Wemo Smart Light Switch 3-Way           | LightSwitchLongPress | Works               | WeMo_WW_2.00.11563.PVT-OWRT-LIGHTV2
 | WSP070    | Wemo Mini Smart Plug                    | N/A                  | N/A                 | N/A
 | WDS060    | Wemo Wi-Fi Smart Light Switch w/ Dimmer | DimmerV2             | Works               | WEMO_WW_2.00.20110904.PVT-RTOS-DimmerV2
