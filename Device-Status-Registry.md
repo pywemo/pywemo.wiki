@@ -2,6 +2,8 @@ This is a list of known products and the pywemo status of each. This list was st
 
 This list is mostly from the Belkin article mentioned above, but it may not be a complete list of all products. SKU's with an asterisk at the end, like F7C029V2*, are not listed in the article.
 
+Note: the SKU unfortunately needs to be looked up on the physical device itself, the device has no API to provide this information.
+
 | SKU's     | Description                             | PyWeMo Object        | PyWeMo Setup Status | Known Working Firmware(s) |
 | --------- | --------------------------------------- | -------------------- | ------------------- | ------------------------- |
 | F7C031    | Wemo Link                               | Bridge               | N/A                 |           N/A
