@@ -23,14 +23,14 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 | F7C027    | Wemo Switch                             | Switch               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
 | F7C062    | Wemo Light Switch v2                    | N/A                  | N/A                 | N/A
 | F7C029    | Wemo Insight                            | Insight              | Works               | WeMo_WW_2.00.11483.PVT-OWRT-Insight
-| F7C029V2* | Wemo Insight V2                         | Insight              | Works               | WeMo_WW_2.00.10062.PVT-OWRT-InsightV2, WeMo_WW_2.00.11851.PVT-OWRT-InsightV2
+| F7C029V2* | Wemo Insight V2                         | Insight              | Works               | WeMo_WW_2.00.10062.PVT-OWRT-InsightV2<br>WeMo_WW_2.00.11851.PVT-OWRT-InsightV2
 | WLS0403   | Wemo Smart Light Switch 3-Way           | LightSwitchLongPress | Works               | WeMo_WW_2.00.11563.PVT-OWRT-LIGHTV2
 | WSP070    | Wemo Mini Smart Plug                    | N/A                  | N/A                 | N/A
 | WDS060    | Wemo Wi-Fi Smart Light Switch w/ Dimmer | DimmerV2             | Works               | WEMO_WW_2.00.20110904.PVT-RTOS-DimmerV2
 | WLS040    | Wemo Smart Light Switch                 | LightSwitchLongPress | Works               | WeMo_WW_2.00.11563.PVT-OWRT-LIGHTV2
 | F7C064    | Wemo HomeKit                            | N/A                  | N/A                 | N/A
 | F7C059    | Wemo Dimmer Light Switch                | DimmerLongPress      | Works               | WeMo_WW_2.00.11453.PVT-OWRT-Dimmer
-| F7C063    | Wemo Mini Plugin Switch                 | Switch               | Works               | WeMo_WW_2.00.11010.PVT-OWRT-SNSV2, WeMo_WW_2.00.11452.PVT-OWRT-SNSV2, WeMo_WW_2.00.11565.PVT-OWRT-SNSV2
-| F7C030    | Wemo Light Switch                       | LightSwitchLongPress | Works               | WeMo_WW_2.00.10062.PVT-OWRT-LS, WeMo_WW_2.00.11408.PVT-OWRT-LS, WeMo_WW_2.00.11851.PVT-OWRT-LS
+| F7C063    | Wemo Mini Plugin Switch                 | Switch               | Works               | WeMo_WW_2.00.11010.PVT-OWRT-SNSV2<br>WeMo_WW_2.00.11452.PVT-OWRT-SNSV2<br>WeMo_WW_2.00.11565.PVT-OWRT-SNSV2
+| F7C030    | Wemo Light Switch                       | LightSwitchLongPress | Works               | WeMo_WW_2.00.10062.PVT-OWRT-LS<br>WeMo_WW_2.00.11408.PVT-OWRT-LS<br>WeMo_WW_2.00.11851.PVT-OWRT-LS
 | WSP090    | Wemo Outdoor Plug                       | OutdoorPlug          | Works               | WEMO_WW_1.00.20081401.PVT-RTOS-OutdoorV1
-| WSP080    | Wemo Mini Smart Plug                    | Switch               | Works               | WEMO_WW_4.00.20101902.PVT-RTOS-SNSV4, WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4
+| WSP080    | Wemo Mini Smart Plug                    | Switch               | Works               | WEMO_WW_4.00.20101902.PVT-RTOS-SNSV4<br>WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4
