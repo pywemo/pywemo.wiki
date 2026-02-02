@@ -1,5 +1,7 @@
 This is a list of known products and the pywemo status of each. This list was started in November of 2025 in response to Belkin ending WeMo support. Any entry with N/A is unreported since this table was added. If you have any of these devices and use them with PyWeMo, please let us know in [this issue](https://github.com/pywemo/pywemo/issues/773) so that we can complete this list.
 
+Additionally, it is likely that any model with "N/A" under "PyWeMo Object" could be supported if a user is found with the given device and can help the maintainers with physical testing to get it added.  Please create a new GitHub issue to discuss if you're interested in helping.
+
 This list is mostly from [this Belkin article](https://www.belkin.com/support-article/?articleNum=335419), but it may not be a complete list of all products. SKU's with an asterisk at the end, like F7C029V2*, are not listed in the article.
 
 Note: the SKU unfortunately needs to be looked up on the physical device itself, the device has no API to provide this information.
@@ -18,7 +20,7 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 | F7C028    | Wemo Motion Sensor                      | Motion               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
 | F5Z0340   | Wemo Switch + Motion Sensor             | N/A                  | N/A                 | N/A
 | F7C043    | Wemo Maker Module                       | Maker                | Works               | WeMo_WW_2.00.11423.PVT-OWRT-Maker
-| F7C061    | Wemo Insight v2                         | N/A                  | N/A                 | N/A
+| F7C061    | Wemo Insight v2                         | Insight (maybe?)     | N/A                 | N/A
 | F7C027    | Wemo Switch                             | Switch               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
 | F7C062    | Wemo Light Switch v2                    | N/A                  | N/A                 | N/A
 | F7C029    | Wemo Insight                            | Insight              | Works               | WeMo_WW_2.00.11483.PVT-OWRT-Insight
