@@ -16,7 +16,6 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 | F7C047    | Wemo Heater A                           | N/A                  | N/A                 | N/A
 | F7C050    | Wemo Coffee Maker (Mr. Coffee)          | CoffeeMaker          | N/A                 | N/A
 | F8J007    | Wi-Fi Baby Monitor                      | N/A                  | N/A                 | N/A
-| F5Z0489   | Wemo LED Lighting Bundle                | N/A                  | N/A                 | N/A
 | F7C028    | Wemo Motion Sensor                      | Motion               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
 | F5Z0340   | Wemo Switch + Motion Sensor             | N/A                  | N/A                 | N/A
 | F7C043    | Wemo Maker Module                       | Maker                | Works               | WeMo_WW_2.00.11423.PVT-OWRT-Maker
