@@ -17,7 +17,6 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 | F7C050    | Wemo Coffee Maker (Mr. Coffee)          | CoffeeMaker          | N/A                 | N/A
 | F8J007    | Wi-Fi Baby Monitor                      | N/A                  | N/A                 | N/A
 | F7C028    | Wemo Motion Sensor                      | Motion               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
-| F5Z0340   | Wemo Switch + Motion Sensor             | N/A                  | N/A                 | N/A
 | F7C043    | Wemo Maker Module                       | Maker                | Works               | WeMo_WW_2.00.11423.PVT-OWRT-Maker
 | F7C061    | Wemo Insight v2                         | Insight (maybe?)     | N/A                 | N/A
 | F7C027    | Wemo Switch                             | Switch               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
@@ -37,4 +36,5 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 
 Note that the following models are not listed above:
 - F7C033 (Wemo Zigbee Bulb, E27) - this is a Zigbee device and thus not directly controllable by pywemo.  It can, however, be connected to a bridge (F7C031) and then indirectly controlled by pywemo.
-- F5Z0489 (Wemo LED Lighting Bundle) - this is just 2x F7C031 and 1x F7C033 all packaged together.
+- F5Z0489 (Wemo LED Lighting Bundle) - this is just 2x F7C031 and 1x F7C033 packaged together.
+- F5Z0340 (Wemo Switch + Motion Sensor) - this is just a F7C027 and F7C028 packaged together.
