@@ -18,7 +18,6 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 | F7C028    | Wemo Motion Sensor                      | Motion               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
 | F5Z0340   | Wemo Switch + Motion Sensor             | N/A                  | N/A                 | N/A
 | F7C043    | Wemo Maker Module                       | Maker                | Works               | WeMo_WW_2.00.11423.PVT-OWRT-Maker
-| F7C033    | Wemo Zigbee Bulb, E27                   | N/A                  | N/A                 | N/A
 | F7C061    | Wemo Insight v2                         | N/A                  | N/A                 | N/A
 | F7C027    | Wemo Switch                             | Switch               | Works               | WeMo_WW_2.00.11851.PVT-OWRT-SNS
 | F7C062    | Wemo Light Switch v2                    | N/A                  | N/A                 | N/A
@@ -34,3 +33,5 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 | F7C030    | Wemo Light Switch                       | LightSwitchLongPress | Works               | WeMo_WW_2.00.10062.PVT-OWRT-LS<br>WeMo_WW_2.00.11408.PVT-OWRT-LS<br>WeMo_WW_2.00.11851.PVT-OWRT-LS
 | WSP090    | Wemo Outdoor Plug                       | OutdoorPlug          | Works               | WEMO_WW_1.00.20081401.PVT-RTOS-OutdoorV1
 | WSP080    | Wemo Mini Smart Plug                    | Switch               | Works               | WEMO_WW_4.00.20101902.PVT-RTOS-SNSV4<br>WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4
+
+Note that F7C033 (Wemo Zigbee Bulb, E27) has been left out of the table as it is a Zigbee device and thus is not controllable directly by pywemo.  It can, however, be connected to a bridge (F7C031) and then indirectly controlled by pywemo.
