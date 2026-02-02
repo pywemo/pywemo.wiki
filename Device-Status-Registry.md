@@ -36,4 +36,6 @@ Note: the SKU unfortunately needs to be looked up on the physical device itself,
 | WSP090    | Wemo Outdoor Plug                       | OutdoorPlug          | Works               | WEMO_WW_1.00.20081401.PVT-RTOS-OutdoorV1
 | WSP080    | Wemo Mini Smart Plug                    | Switch               | Works               | WEMO_WW_4.00.20101902.PVT-RTOS-SNSV4<br>WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4
 
-Note that F7C033 (Wemo Zigbee Bulb, E27) has been left out of the table as it is a Zigbee device and thus is not controllable directly by pywemo.  It can, however, be connected to a bridge (F7C031) and then indirectly controlled by pywemo.
+Note that the following models are not listed above:
+- F7C033 (Wemo Zigbee Bulb, E27) - this is a Zigbee device and thus not directly controllable by pywemo.  It can, however, be connected to a bridge (F7C031) and then indirectly controlled by pywemo.
+- F5Z0489 (Wemo LED Lighting Bundle) - this is just a F7C031 and F7C033 packaged together.
